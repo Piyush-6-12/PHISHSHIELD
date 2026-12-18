@@ -1,4 +1,4 @@
-# Changelog
+# Changelog`n`n## 1.1.1 — 18 December 2026`n`n- Corrected a malformed ellipsis character in the content-script status message.`n- Rechecked extension files, tests, and the browser release package.
 
 ## 1.1.0 — 18 December 2026
 

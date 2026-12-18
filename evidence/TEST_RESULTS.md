@@ -1,6 +1,6 @@
 # PHISHSHIELD Test Results
 
-**Release:** 1.1.0  
+**Release:** 1.1.1  
 **Test date:** 18 December 2026  
 **Environment:** Node.js v26.2.0; Microsoft Edge 159.0.4402.55 on Windows 11
 

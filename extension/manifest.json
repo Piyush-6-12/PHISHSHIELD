@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "PHISHSHIELD - Phishing Link Guard",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Checks supported links in Microsoft Edge and Google Chrome before navigation and warns about suspicious destinations.",
   "permissions": ["storage", "alarms"],
   "host_permissions": ["http://*/*", "https://*/*"],
