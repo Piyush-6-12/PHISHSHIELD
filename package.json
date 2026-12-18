@@ -1,0 +1,11 @@
+{
+  "name": "phishshield-browser-extension",
+  "version": "1.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node scripts/validate-project.mjs",
+    "evaluate:feed": "node scripts/evaluate-openphish-feed.mjs"
+  }
+}

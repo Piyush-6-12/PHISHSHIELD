@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PHISHSHIELD warning</title><link rel="stylesheet" href="ui.css"></head>
+<body class="warning-page">
+  <main class="warning-card">
+    <div class="brand"><div class="mark">P</div><div><h1>PHISHSHIELD</h1><p>Destination check</p></div></div>
+    <div id="alert-icon" class="alert-icon">!</div>
+    <p class="eyebrow">LINK CHECK RESULT</p>
+    <h2 id="headline">This link needs your attention</h2>
+    <p id="summary" class="summary">Review the reasons before continuing.</p>
+    <div class="score-line"><span id="classification" class="tag unknown">UNKNOWN</span><strong id="score">Risk score unavailable</strong></div>
+    <div class="destination"><small>DESTINATION URL</small><code id="url">Loading...</code></div>
+    <section class="reasons"><h3>Why was this shown?</h3><ul id="reasons"></ul></section>
+    <div class="actions"><button id="back" class="secondary">Go back to safety</button><button id="continue" class="danger">Continue anyway</button></div>
+    <p class="disclaimer">This prototype combines local URL indicators with an optional cached list of reported phishing URLs. It can still miss new threats and can flag legitimate URLs. Never enter passwords, payment details, or one-time codes on a page you cannot independently verify.</p>
+  </main>
+  <script src="warning.js"></script>
+</body></html>

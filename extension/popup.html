@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PHISHSHIELD</title><link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <header class="brand"><div class="mark">P</div><div><h1>PHISHSHIELD</h1><p>Link protection</p></div></header>
+  <section class="panel">
+    <div class="toggle-row"><div><strong>Click protection</strong><small>Check supported links before they open</small></div><label class="switch"><input id="enabled" type="checkbox"><span></span></label></div>
+    <div class="status-line"><span class="dot"></span><span id="status">Loading protection status...</span></div>
+    <p id="feed-status" class="feed-status">Checking the known-phishing list...</p>
+  </section>
+  <section class="panel scan-panel">
+    <h2>Check a link manually</h2>
+    <form id="scan-form"><label class="sr-only" for="url-input">Website URL</label><input id="url-input" type="url" placeholder="https://example.com" required><button type="submit">Scan URL</button></form>
+    <div id="scan-result" class="result hidden" aria-live="polite"></div>
+  </section>
+  <section class="panel"><div class="section-head"><h2>Recent scans</h2><span id="history-count">0</span></div><div id="history-list" class="history-list"><p class="muted">No scans yet.</p></div></section>
+  <footer>URL checks stay on this device. A low-risk result is not a safety guarantee.</footer>
+  <script src="popup.js"></script>
+</body>
+</html>
